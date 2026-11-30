@@ -41,6 +41,12 @@ Credit card fraud is a major challenge in digital financial transactions. NANVYR
 6. Model export and integration
 7. Fraud prediction and risk analysis
 
+## Live Application
+
+**Explore NANVYRA:** [Launch Live Application](https://nanvyra.streamlit.app)
+
+Experience AI-powered credit card fraud detection through the interactive NANVYRA dashboard.
+
 ## Installation and Execution
 
 ### 1. Clone the repository
